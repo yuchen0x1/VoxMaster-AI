@@ -2,7 +2,7 @@ altgraph==0.17.5
 av==18.1.1
 certifi==2026.11.20
 cffi==2.1.1
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 colorama==0.4.6
 flatbuffers==25.12.19
 idna==3.20
