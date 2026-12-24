@@ -17,7 +17,7 @@
 | 修复 CLI 权重注入后 | 365 通过、1 跳过（366） | 106.869 s；`.audit/040-post/final.xml` |
 | **最终全量（含事务/隐私/发布保护修复）** | **436 通过、1 跳过、0 失败、0 错误（437）** | **212.295 s**；`.audit/040-release-review/shipped.xml` |
 | 指纹/原子发布/长尾/多轨回放专项 | 12 通过、0 跳过 | `.audit/040-post/transactions.xml` |
-| 原生 Qt 截图验证 | 成功，错误数组为空 | `docs/evidence-040/ui.json`；授权 FLEURS + 合成伴奏，不代表真实歌曲音质；最终代码复测 `.audit/040-release-review/ui-native/` |
+| 原生 Qt 截图验证 | 成功，错误数组为空 | `docs/evidence-040/ui.jsonon`；授权 FLEURS + 合成伴奏，不代表真实歌曲音质；最终代码复测 `.audit/040-release-review/ui-native/` |
 | 代码编译/版本一致性/Ruff F 检查 | 通过 | `compileall`、`scripts/version.py`（0.4.0）、`ruff check --select F --ignore F841` |
 | 冻结 Windows 应用自检 | PASS（真实 DirectML、WAV/MP3/FLAC/AAC） | `.audit/040-release-review/freeze-verified.txt` 与隔离构建 `build/bundle-*.json` |
 | 推送后 GitHub Actions 四平台回归 | **全部 success**：Windows、Ubuntu 24.04、macOS 15、macOS 15 Intel，actionlint 作业亦通过 | run [44751308841](https://github.com/yuchen0x1/VoxMaster-AI/actions/runs/44751308841)；runner 环境不等于 Windows 10 实机验收 |

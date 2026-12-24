@@ -8,7 +8,7 @@
 | 逐样本评分表 | build/acceptance-011/blind/listen/ratings.csv，填写前复制为个人记录 |
 | 操作员复核 | build/acceptance-011/blind/engineering，每组包括密钥、施加增益、源文件版本、音频分析、监听文件复测与哈希 |
 | 独立的真人两版本盲听 | build/acceptance-011/live-pair/listen，用户答复保存在 human-response.json |
-| 素材数据、许可与处理参数索引 | [测试目录](../tests/mc_corpus/README.md)、[来源](../tests/mc_corpus/sources.json) |
+| 素材数据、许可与处理参数索引 | [测试目录](../tests/mc_corpus/README.md)、[来源](../tests/mc_corpus/sources.jsonon) |
 
 播放器只访问匿名试听文件，可在相同进度切换。使用 A、B、C 选择片段，空格切换播放/暂停。也可用支持固定输出音量的本地播放器。首次打开时选取自己熟悉的一段校准监听音量，整轮保持相同系统音量、输出设备和空间处理设置。
 

@@ -37,5 +37,5 @@
 
 - Google FLEURS 普通话录音按 CC BY 4.0 使用。源码测试样本的原文件名、作者、修改情况及散列见 tests/fixtures/README.md。[原始数据说明](https://huggingface.co/datasets/google/fleurs)
 - VocalSet 1.1 为 Julia Wilkins、Prem Seetharaman、Alison Wahl 与 Bryan Pardo 发布的真人演唱录音。第三方署名与许可为 CC BY 4.0，专项脚本按 ZIP 成员记录原名与散列。源文件由使用者运行测试获取。[VocalSet 1.1 固定发布记录](https://zenodo.org/records/1203819)
-- 八条 Freesound 验收样本按各自发布页的 CC0 1.0 标注本地使用。作品 ID、署名、原页和文件散列位于源码 tests/mc_corpus/sources.json，录音与受控重混保存在本机验收目录。[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- 八条 Freesound 验收样本按各自发布页的 CC0 1.0 标注本地使用。作品 ID、署名、原页和文件散列位于源码 tests/mc_corpus/sources.jsonon，录音与受控重混保存在本机验收目录。[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - 本地用户指定的商用录音和听审输出留在验收目录。型号为 Spleeter 的两份权重由模型中心单独获取；当前推理运行时包含 DirectML 和 CPU，独立 CUDA 验证环境与正式打包运行时分别记录。[模型来源和授权](MODELS.md)
